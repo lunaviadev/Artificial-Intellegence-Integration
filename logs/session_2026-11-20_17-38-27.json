@@ -1,0 +1,63 @@
+{
+	"by_kind": {
+		"embed_intents": {
+			"avg_ms": 2628.1,
+			"avg_tok_s": 0.0,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 2628.1,
+			"min_ms": 2628.1,
+			"output_tokens": 0,
+			"p95_ms": 2628.1
+		},
+		"intent": {
+			"avg_ms": 0.0,
+			"avg_tok_s": 0.0,
+			"count": 0,
+			"json_valid_rate": 0.0,
+			"max_ms": 0.0,
+			"min_ms": 0.0,
+			"output_tokens": 0,
+			"p95_ms": 0.0
+		}
+	},
+	"csv": "C:/Users/kinab/OneDrive/Documents/GitHub/Artificial Intellegence Integration/logs/telemetry_2026-11-20_17-38-27.csv",
+	"fallback_requests": 133,
+	"hardware": {
+		"cpu": "AMD Ryzen 7 260 w/ Radeon 780M Graphics",
+		"cpu_threads": 16,
+		"distribution": "Windows",
+		"godot": "4.7.2-stable (steam)",
+		"os": "Windows",
+		"os_version": "10.0.26200",
+		"ram_gb": 15.3,
+		"render_api": "",
+		"render_gpu": "",
+		"render_gpu_vendor": "",
+		"renderer": "forward_plus"
+	},
+	"model": {
+		"digest": "46e0c10c039e",
+		"embed_model": "nomic-embed-text",
+		"family": "llama",
+		"format": "gguf",
+		"modified_at": "2026-11-20T11:47:28.0818188Z",
+		"name": "llama3.1:8b",
+		"ollama_version": "0.40.16",
+		"parameter_size": "8.0B",
+		"quantization": "Q4_K_M",
+		"size_gb": 4.92
+	},
+	"overall": {
+		"avg_ms": 2628.1,
+		"avg_tok_s": 0.0,
+		"count": 1,
+		"json_valid_rate": 1.0,
+		"max_ms": 2628.1,
+		"min_ms": 2628.1,
+		"output_tokens": 0,
+		"p95_ms": 2628.1
+	},
+	"requests": 134,
+	"session": "2026-11-20_17-38-27"
+}

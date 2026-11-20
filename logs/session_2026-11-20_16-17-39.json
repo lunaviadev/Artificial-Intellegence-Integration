@@ -1,0 +1,115 @@
+{
+	"by_kind": {
+		"embed_intent_query": {
+			"avg_ms": 46.1,
+			"avg_tok_s": 0.0,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 46.1,
+			"min_ms": 46.1,
+			"output_tokens": 0,
+			"p95_ms": 46.1
+		},
+		"embed_intents": {
+			"avg_ms": 662.3,
+			"avg_tok_s": 0.0,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 662.3,
+			"min_ms": 662.3,
+			"output_tokens": 0,
+			"p95_ms": 662.3
+		},
+		"embed_memory": {
+			"avg_ms": 145.166666666667,
+			"avg_tok_s": 0.0,
+			"count": 6,
+			"json_valid_rate": 1.0,
+			"max_ms": 379.5,
+			"min_ms": 39.9,
+			"output_tokens": 0,
+			"p95_ms": 303.9
+		},
+		"embed_query": {
+			"avg_ms": 36.4,
+			"avg_tok_s": 0.0,
+			"count": 3,
+			"json_valid_rate": 1.0,
+			"max_ms": 42.0,
+			"min_ms": 26.8,
+			"output_tokens": 0,
+			"p95_ms": 40.4
+		},
+		"intent": {
+			"avg_ms": 0.0,
+			"avg_tok_s": 0.0,
+			"count": 0,
+			"json_valid_rate": 0.0,
+			"max_ms": 0.0,
+			"min_ms": 0.0,
+			"output_tokens": 0,
+			"p95_ms": 0.0
+		},
+		"text_opener": {
+			"avg_ms": 3603.3,
+			"avg_tok_s": 28.34,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 3603.3,
+			"min_ms": 3603.3,
+			"output_tokens": 93,
+			"p95_ms": 3603.3
+		},
+		"text_reply": {
+			"avg_ms": 2102.4,
+			"avg_tok_s": 29.69,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 2102.4,
+			"min_ms": 2102.4,
+			"output_tokens": 59,
+			"p95_ms": 2102.4
+		}
+	},
+	"csv": "C:/Users/kinab/OneDrive/Documents/GitHub/Artificial Intellegence Integration/logs/telemetry_2026-11-20_16-17-39.csv",
+	"fallback_requests": 1,
+	"hardware": {
+		"cpu": "AMD Ryzen 7 260 w/ Radeon 780M Graphics",
+		"cpu_threads": 16,
+		"distribution": "Windows",
+		"godot": "4.7.2-stable (steam)",
+		"os": "Windows",
+		"os_version": "10.0.26200",
+		"ram_gb": 15.3,
+		"render_api": "12_0",
+		"render_gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+		"render_gpu_vendor": "NVIDIA",
+		"renderer": "forward_plus"
+	},
+	"model": {
+		"digest": "46e0c10c039e",
+		"embed_model": "nomic-embed-text",
+		"family": "llama",
+		"format": "gguf",
+		"loaded_size_mb": 5821,
+		"modified_at": "2026-11-20T11:47:28.0818188Z",
+		"name": "llama3.1:8b",
+		"ollama_version": "0.40.16",
+		"parameter_size": "8.0B",
+		"quantization": "Q4_K_M",
+		"size_gb": 4.92,
+		"vram_mb": 5821
+	},
+	"overall": {
+		"avg_ms": 568.792307692308,
+		"avg_tok_s": 29.015,
+		"count": 13,
+		"json_valid_rate": 1.0,
+		"max_ms": 3603.3,
+		"min_ms": 26.8,
+		"output_tokens": 152,
+		"p95_ms": 2102.4
+	},
+	"requests": 14,
+	"session": "2026-11-20_16-17-39"
+}

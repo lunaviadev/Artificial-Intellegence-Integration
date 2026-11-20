@@ -1,0 +1,42 @@
+{
+	"cute_cute": {"title": "CUTE ♡ CUTE", "tag": "true ending", "pages": [
+		"the release page goes live at noon. ophia doesn't refresh it once.\nshe's too busy showing you something.",
+		"a tiny game. two girls in a tiny room. one of them is very bad at sleeping, and the other one keeps her company anyway.\nit's called 'cute cute'. it's about you.",
+		"'i wrote devlogs for three years so someone would know me,' she says. 'you read them. you stayed.'\nthe noise in her head isn't gone. but it's quieter now. it's quieter with you."]},
+	"indie_darling": {"title": "INDIE DARLING", "tag": "good ending", "pages": [
+		"her game catches. not mira-big. but big enough that strangers make fanart and a streamer calls it 'genuinely special'.",
+		"ophia prints the review and sticks it over the old one in her head.\nrent is paid. the fridge is full. she sleeps eight hours, twice in a row.",
+		"'next one's going to be weirder,' she says. you believe her."]},
+	"quiet_life": {"title": "QUIET LIFE", "tag": "bittersweet ending", "pages": [
+		"she closes the engine one evening and doesn't open it again for a while.",
+		"she gets a part-time job at a bookshop. she draws in the margins of receipts.\nyou're poor. you're happy. those turn out to be compatible.",
+		"sometimes she says 'maybe someday'. you say 'maybe'. it's enough."]},
+	"sold_out": {"title": "SOLD OUT", "tag": "hollow ending", "pages": [
+		"the money is real. the apartment is bigger. the game has her name in very small letters.",
+		"she smiles in interviews. she smiles at you. it's the same smile.",
+		"one night you find lullaby.exe running in a window, paused on the title screen. she says she was just checking something."]},
+	"crunch_ghost": {"title": "CRUNCH GHOST", "tag": "bad ending", "pages": [
+		"she stops sleeping. then she stops eating. then, one morning, she just stops.",
+		"she sits in front of the engine with her hands in her lap and can't remember how to make anything.",
+		"the doctor uses the word 'burnout' like it's small. it isn't small. it takes a long time. you stay."]},
+	"paranoia": {"title": "PARANOIA", "tag": "dark ending", "pages": [
+		"the messages get stranger. she says the fans are in the walls. she says you're one of them.",
+		"one night she isn't there. her phone is on the desk, still warm, open to a draft you'll never finish reading.",
+		"the screen of ♡OS flickers. something types, slowly:\n'are you there'\nthere is no one to answer."]},
+	"read_receipt": {"title": "READ RECEIPT", "tag": "bad ending", "pages": [
+		"she packs one bag. biscuit goes in last.",
+		"'i can't keep being the only one who tries,' she says. she doesn't cry. that's the worst part.",
+		"later your phone buzzes. it's a game. her game. the credits say 'special thanks to no one.'\nseen 11:42pm."]},
+	"evicted": {"title": "EVICTED", "tag": "bad ending", "pages": [
+		"the notice is pink. it would be cute if it wasn't the end.",
+		"you carry her monitor down four flights of stairs. she carries biscuit and the half-finished build on a usb stick.",
+		"'we'll make it work,' she says, sitting on the curb. she says it like a question."]},
+	"persona": {"title": "PERSONA", "tag": "strange ending", "pages": [
+		"her follower count goes up and up. her stream persona gets brighter. louder. cuter.",
+		"off stream she doesn't talk much anymore. on stream she never stops.",
+		"one day she calls you by her chat's nickname for you. she doesn't notice. you do."]},
+	"wip": {"title": "WORK IN PROGRESS", "tag": "neutral ending", "pages": [
+		"two weeks pass. the game isn't finished. neither are you two.",
+		"rent is paid, somehow. the build is saved, somehow.",
+		"'tomorrow,' she says, and for once it doesn't sound like a threat."]}
+}

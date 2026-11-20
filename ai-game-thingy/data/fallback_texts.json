@@ -1,0 +1,39 @@
+{
+	"opener": {
+		"happy": ["hiii :3\nthat was actually nice", "ok i'm in a good mood\ndon't make it weird ^^", "babe\nbabeee\nlook at me being productive :p"],
+		"stressed": ["can't talk long\nthe build is broken again", "i'm fine\njust tired", "why is everything so hard today"],
+		"paranoid": ["are you there", "who were you talking to earlier\nare you there", "something feels wrong\ndo you feel it too"],
+		"sad": ["hey\nsorry i'm quiet today ;-;", "i keep thinking about the reviews\nsorry", "do you ever feel like a background npc"],
+		"neutral": ["hey :3", "whatcha doing", "i made strawberry milk\nthere's some for you"]
+	},
+	"reply": {
+		"positive": ["...thank you\nyou always know what to say <3", "stoppp\nok don't stop :3", "i needed that\nmore than you know", "you're too nice to me ^^"],
+		"neutral": ["mm\nok", "yeah\ni guess", "okay. noted :p"],
+		"negative": ["oh\nok", "cool\nthat's cool", "why would you say that", "...i'm gonna go work"]
+	},
+	"paranoid_tail": ["\nare you still there", "\nyou'd tell me right\nif something was wrong", "\nwho else have you said that to"],
+	"release": {
+		"titles": ["SOFT LOCK", "biscuit's last dream", "LITTLE HAUNTS", "rot & rabbits", "PLEASE STAY", "heartware.exe"],
+		"taglines": ["a cute game about something terrible", "the rabbit knows what you did", "you can't save everyone. you can try."],
+		"reviews_good": ["genuinely haunting and adorable. 10/10 would cry again", "the art?? the music?? who is this dev", "short but it stuck with me for days"],
+		"reviews_bad": ["looks cute, plays mid", "too weird for me, refunded", "dev clearly copies a certain other dev lol"],
+		"reviews_mixed": ["buggy but charming", "i don't get it but i can't stop thinking about it"]
+	},
+	"chirps": [
+		{"user": "pixelwitch", "text": "ophia's sprites are so crunchy and cute i'm feral", "tone": "love"},
+		{"user": "devlog_daily", "text": "small dev ophia is cooking something weird. watch this space", "tone": "neutral"},
+		{"user": "mid_enjoyer", "text": "another 'cute but dark' indie game. groundbreaking. yawn", "tone": "hate"},
+		{"user": "biscuitfan99", "text": "i know which coffee shop she goes to lol", "tone": "weird"},
+		{"user": "cozy_cryptid", "text": "comfort dev. protect her at all costs", "tone": "love"}
+	],
+	"diary": [
+		"today was a day. i made stuff. i didn't hate all of it. she was here. that helped.",
+		"the noise was loud today. i hid it well i think. i don't know if she noticed. i hope she noticed. i hope she didn't.",
+		"wrote code. deleted code. ate something because she made me. small win."
+	],
+	"final": {
+		"good": "hey. thank you for staying. i mean it. <3",
+		"bad": "i'm sorry i couldn't be what you needed. i'm sorry.",
+		"dark": "are you there"
+	}
+}

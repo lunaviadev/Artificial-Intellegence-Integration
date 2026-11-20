@@ -1,0 +1,266 @@
+timestamp,session_s,kind,model,ok,json_valid,fallback,round_trip_ms,total_ms,load_ms,prompt_eval_ms,eval_ms,prompt_tokens,output_tokens,tokens_per_sec,day,memories,note
+2026-11-20 15:51:06,0.18,embed_memory,nomic-embed-text,true,true,false,52.8,0.0,0.0,0.0,0.0,11,0,0.0,-1,,1 texts
+2026-11-20 15:51:06,0.86,embed_intents,nomic-embed-text,true,true,false,737.6,0.0,0.0,0.0,0.0,558,0,0.0,-1,,71 texts
+2026-11-20 15:51:07,0.91,embed_memory,nomic-embed-text,true,true,false,727.6,0.0,0.0,0.0,0.0,52,0,0.0,-1,,3 texts
+2026-11-20 15:51:07,0.96,embed_query,nomic-embed-text,true,true,false,42.6,0.0,0.0,0.0,0.0,9,0,0.0,-1,,1 texts
+2026-11-20 15:51:07,1.0,embed_memory,nomic-embed-text,true,true,false,39.2,0.0,0.0,0.0,0.0,18,0,0.0,-1,,1 texts
+2026-11-20 15:51:07,1.01,embed_intent_query,nomic-embed-text,true,true,false,47.9,0.0,0.0,0.0,0.0,9,0,0.0,-1,,1 texts
+2026-11-20 15:51:08,1.91,embed_memory,nomic-embed-text,true,true,false,51.9,0.0,0.0,0.0,0.0,31,0,0.0,-1,,1 texts
+2026-11-20 15:51:08,1.98,embed_memory,nomic-embed-text,true,true,false,62.0,0.0,0.0,0.0,0.0,52,0,0.0,-1,,2 texts
+2026-11-20 15:51:10,4.6,embed_memory,nomic-embed-text,true,true,false,41.9,0.0,0.0,0.0,0.0,17,0,0.0,-1,,1 texts
+2026-11-20 15:51:10,4.79,embed_query,nomic-embed-text,true,true,false,49.1,0.0,0.0,0.0,0.0,33,0,0.0,-1,,1 texts
+2026-11-20 15:51:13,7.53,text_opener,llama3.1:8b,true,true,false,2738.5,2720.1,11.5,148.4,2549.9,1802,80,31.37,1,4,
+2026-11-20 15:51:13,7.56,embed_memory,nomic-embed-text,true,true,false,26.1,0.0,0.0,0.0,0.0,7,0,0.0,-1,,1 texts
+2026-11-20 15:51:14,8.39,embed_query,nomic-embed-text,true,true,false,40.6,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:51:17,11.26,text_reply,llama3.1:8b,true,true,false,2866.2,2848.5,7.1,95.7,2735.7,1824,78,28.51,1,5,
+2026-11-20 15:51:17,11.34,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:51:18,12.09,embed_query,nomic-embed-text,true,true,false,47.7,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:51:21,15.64,text_reply,llama3.1:8b,true,true,false,3547.0,3526.7,7.9,148.1,3361.0,1884,128,38.08,1,5,
+2026-11-20 15:51:21,15.68,embed_memory,nomic-embed-text,true,true,false,39.9,0.0,0.0,0.0,0.0,12,0,0.0,-1,,1 texts
+2026-11-20 15:51:22,16.25,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,compliment_work (phrase 1.00)
+2026-11-20 15:51:24,17.95,embed_query,nomic-embed-text,true,true,false,40.5,0.0,0.0,0.0,0.0,33,0,0.0,-1,,1 texts
+2026-11-20 15:51:27,20.95,text_opener,llama3.1:8b,true,true,false,2997.4,2974.8,8.4,186.1,2770.7,1892,84,30.32,1,6,
+2026-11-20 15:51:27,21.85,embed_query,nomic-embed-text,true,true,false,39.9,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:51:32,25.97,text_reply,llama3.1:8b,true,true,false,4116.2,4108.2,6.6,149.5,3943.0,1900,154,39.06,1,6,
+2026-11-20 15:51:32,26.01,embed_memory,nomic-embed-text,true,true,false,40.3,0.0,0.0,0.0,0.0,13,0,0.0,-1,,1 texts
+2026-11-20 15:51:32,26.05,embed_memory,nomic-embed-text,true,true,false,34.0,0.0,0.0,0.0,0.0,13,0,0.0,-1,,1 texts
+2026-11-20 15:51:32,26.31,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:51:32,26.77,embed_memory,nomic-embed-text,true,true,false,69.7,0.0,0.0,0.0,0.0,21,0,0.0,-1,,1 texts
+2026-11-20 15:51:33,27.06,embed_query,nomic-embed-text,true,true,false,26.8,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:51:36,30.08,text_reply,llama3.1:8b,true,true,false,3018.9,2999.4,11.5,381.1,2592.8,2075,78,30.08,1,8,
+2026-11-20 15:51:36,30.21,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,promise (phrase 1.00)
+2026-11-20 15:51:38,31.91,embed_query,nomic-embed-text,true,true,false,41.3,0.0,0.0,0.0,0.0,36,0,0.0,-1,,1 texts
+2026-11-20 15:51:40,34.68,text_opener,llama3.1:8b,true,true,false,2767.7,2745.6,9.2,245.8,2475.9,2053,65,26.25,1,8,
+2026-11-20 15:51:41,35.59,embed_query,nomic-embed-text,true,true,false,47.2,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:51:46,40.28,text_reply,llama3.1:8b,true,true,false,4692.2,4673.5,8.4,201.0,4447.3,2057,162,36.43,1,8,
+2026-11-20 15:51:46,40.32,embed_memory,nomic-embed-text,true,true,false,34.0,0.0,0.0,0.0,0.0,12,0,0.0,-1,,1 texts
+2026-11-20 15:51:46,40.36,embed_memory,nomic-embed-text,true,true,false,39.3,0.0,0.0,0.0,0.0,16,0,0.0,-1,,1 texts
+2026-11-20 15:51:46,40.37,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:51:47,41.11,embed_query,nomic-embed-text,true,true,false,47.6,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:51:49,43.69,text_reply,llama3.1:8b,true,true,false,2549.9,2528.7,9.6,237.2,2266.6,2077,76,33.53,1,8,
+2026-11-20 15:51:50,43.94,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,ask_feelings (phrase 1.00)
+2026-11-20 15:51:50,44.61,embed_query,nomic-embed-text,true,true,false,47.4,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:51:54,48.57,text_reply,llama3.1:8b,true,true,false,3962.6,3942.3,7.7,238.6,3679.4,2106,138,37.51,1,8,
+2026-11-20 15:51:57,51.25,text_reply,llama3.1:8b,true,true,false,2673.3,2656.1,7.0,40.5,2595.6,2106,101,38.91,1,8,
+2026-11-20 15:51:57,51.55,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,goodnight (chip 1.00)
+2026-11-20 15:51:57,51.69,embed_query,nomic-embed-text,true,true,false,40.7,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:52:03,57.75,day_summary,llama3.1:8b,true,true,false,6053.6,6032.1,9.8,392.1,5614.0,2346,234,41.68,1,8,
+2026-11-20 15:52:03,57.78,embed_memory,nomic-embed-text,true,true,false,33.6,0.0,0.0,0.0,0.0,27,0,0.0,-1,,1 texts
+2026-11-20 15:52:07,60.95,embed_query,nomic-embed-text,true,true,false,53.1,0.0,0.0,0.0,0.0,32,0,0.0,-1,,1 texts
+2026-11-20 15:52:11,65.34,text_opener,llama3.1:8b,true,true,false,4379.6,4362.4,12.1,404.3,3930.2,2110,131,33.33,2,8,
+2026-11-20 15:52:11,65.38,embed_memory,nomic-embed-text,true,true,false,46.6,0.0,0.0,0.0,0.0,12,0,0.0,-1,,1 texts
+2026-11-20 15:52:11,65.43,embed_memory,nomic-embed-text,true,true,false,39.7,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:52:12,66.04,embed_query,nomic-embed-text,true,true,false,38.9,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:52:15,69.85,text_reply,llama3.1:8b,true,true,false,3759.7,3370.6,173.7,213.8,2919.6,2098,99,33.91,2,8,
+2026-11-20 15:52:16,69.89,embed_memory,nomic-embed-text,true,true,false,39.9,0.0,0.0,0.0,0.0,11,0,0.0,-1,,1 texts
+2026-11-20 15:52:16,70.0,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,comfort (phrase 1.00)
+2026-11-20 15:52:16,70.56,embed_query,nomic-embed-text,true,true,false,33.8,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:52:20,74.63,text_reply,llama3.1:8b,true,true,false,4073.8,4057.5,7.9,236.7,3796.0,2111,139,36.62,2,8,
+2026-11-20 15:52:20,74.68,embed_memory,nomic-embed-text,true,true,false,46.8,0.0,0.0,0.0,0.0,13,0,0.0,-1,,1 texts
+2026-11-20 15:52:20,74.85,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:52:22,76.58,embed_query,nomic-embed-text,true,true,false,68.2,0.0,0.0,0.0,0.0,36,0,0.0,-1,,1 texts
+2026-11-20 15:52:24,78.79,text_opener,llama3.1:8b,true,true,false,2205.4,2186.3,30.5,247.7,1889.3,2069,49,25.94,2,8,
+2026-11-20 15:52:27,81.0,text_opener,llama3.1:8b,true,true,false,2206.8,2199.1,11.3,49.3,2121.7,2069,62,29.22,2,8,
+2026-11-20 15:52:27,81.78,embed_query,nomic-embed-text,true,true,false,40.9,0.0,0.0,0.0,0.0,7,0,0.0,-1,,1 texts
+2026-11-20 15:52:30,84.0,text_reply,llama3.1:8b,true,true,false,2213.0,2191.4,8.2,390.2,1778.8,2106,65,36.54,2,8,
+2026-11-20 15:52:30,84.25,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,food (phrase 1.00)
+2026-11-20 15:52:31,84.95,embed_query,nomic-embed-text,true,true,false,33.8,0.0,0.0,0.0,0.0,13,0,0.0,-1,,1 texts
+2026-11-20 15:52:34,88.59,text_reply,llama3.1:8b,true,true,false,3636.0,3616.2,13.2,233.3,3353.7,2158,120,35.78,2,8,
+2026-11-20 15:52:35,89.6,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,ask_feelings (chip 1.00)
+2026-11-20 15:52:37,91.3,embed_query,nomic-embed-text,true,true,false,40.6,0.0,0.0,0.0,0.0,37,0,0.0,-1,,1 texts
+2026-11-20 15:52:43,97.2,text_opener,llama3.1:8b,true,true,false,5899.8,5879.1,8.2,262.6,5587.0,2159,189,33.83,2,8,
+2026-11-20 15:52:46,100.73,text_opener,llama3.1:8b,true,true,false,3526.1,3507.1,8.6,51.2,3432.5,2159,117,34.09,2,8,
+2026-11-20 15:52:47,101.57,embed_query,nomic-embed-text,true,true,false,40.7,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:52:52,106.41,text_reply,llama3.1:8b,true,true,false,4837.7,4818.3,7.8,201.7,4590.1,2133,161,35.08,2,8,
+2026-11-20 15:52:52,106.46,embed_memory,nomic-embed-text,true,true,false,46.9,0.0,0.0,0.0,0.0,16,0,0.0,-1,,1 texts
+2026-11-20 15:52:52,106.51,embed_memory,nomic-embed-text,true,true,false,46.7,0.0,0.0,0.0,0.0,11,0,0.0,-1,,1 texts
+2026-11-20 15:52:52,106.79,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (phrase 1.00)
+2026-11-20 15:52:53,107.36,embed_query,nomic-embed-text,true,true,false,40.3,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:52:56,110.47,text_reply,llama3.1:8b,true,true,false,3115.6,3098.1,9.7,240.5,2835.1,2147,109,38.45,2,8,
+2026-11-20 15:52:56,110.52,embed_memory,nomic-embed-text,true,true,false,46.6,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:52:56,110.59,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,goodnight (chip 1.00)
+2026-11-20 15:52:57,111.2,embed_query,nomic-embed-text,true,true,false,40.7,0.0,0.0,0.0,0.0,13,0,0.0,-1,,1 texts
+2026-11-20 15:52:59,113.35,text_reply,llama3.1:8b,true,true,false,2143.8,2124.3,11.1,244.2,1852.1,2179,55,29.7,2,8,
+2026-11-20 15:53:02,116.37,text_reply,llama3.1:8b,true,true,false,3019.3,3001.9,7.4,48.5,2931.2,2179,103,35.14,2,8,
+2026-11-20 15:53:02,116.41,embed_memory,nomic-embed-text,true,true,false,40.1,0.0,0.0,0.0,0.0,12,0,0.0,-1,,1 texts
+2026-11-20 15:53:02,116.44,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,reassure (phrase 1.00)
+2026-11-20 15:53:02,116.58,embed_query,nomic-embed-text,true,true,false,34.2,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:53:10,124.12,day_summary,llama3.1:8b,true,true,false,7537.2,7518.7,6.5,397.3,7097.8,2428,333,46.92,2,8,
+2026-11-20 15:53:10,124.23,embed_memory,nomic-embed-text,true,true,false,103.3,0.0,0.0,0.0,0.0,34,0,0.0,-1,,1 texts
+2026-11-20 15:53:10,124.28,embed_memory,nomic-embed-text,true,true,false,52.1,0.0,0.0,0.0,0.0,18,0,0.0,-1,,1 texts
+2026-11-20 15:53:13,127.67,embed_memory,nomic-embed-text,true,true,false,51.7,0.0,0.0,0.0,0.0,18,0,0.0,-1,,1 texts
+2026-11-20 15:53:13,127.87,embed_query,nomic-embed-text,true,true,false,48.9,0.0,0.0,0.0,0.0,37,0,0.0,-1,,1 texts
+2026-11-20 15:53:16,130.2,text_opener,llama3.1:8b,true,true,false,2335.5,2318.8,7.7,290.1,2004.7,2162,72,35.92,3,8,
+2026-11-20 15:53:17,131.25,embed_query,nomic-embed-text,true,true,false,34.7,0.0,0.0,0.0,0.0,13,0,0.0,-1,,1 texts
+2026-11-20 15:53:19,133.55,text_reply,llama3.1:8b,true,true,false,2301.0,2282.7,7.4,206.2,2053.7,2150,64,31.16,3,8,
+2026-11-20 15:53:19,133.7,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,ask_feelings (chip 1.00)
+2026-11-20 15:53:20,134.18,embed_query,nomic-embed-text,true,true,false,40.6,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:53:24,137.93,text_reply,llama3.1:8b,true,true,false,3747.2,3728.7,5.9,229.2,3477.2,2171,128,36.81,3,8,
+2026-11-20 15:53:26,140.56,text_reply,llama3.1:8b,true,true,false,2630.3,2608.8,7.3,52.7,2533.7,2171,75,29.6,3,8,
+2026-11-20 15:53:26,140.66,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,compliment_work (phrase 1.00)
+2026-11-20 15:53:29,143.2,embed_query,nomic-embed-text,true,true,false,41.4,0.0,0.0,0.0,0.0,13,0,0.0,-1,,1 texts
+2026-11-20 15:53:32,146.04,text_reply,llama3.1:8b,true,true,false,2830.5,2808.8,6.3,246.2,2535.0,2143,93,36.69,3,8,
+2026-11-20 15:53:32,146.75,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,ask_feelings (chip 1.00)
+2026-11-20 15:53:33,147.19,embed_query,nomic-embed-text,true,true,false,39.9,0.0,0.0,0.0,0.0,33,0,0.0,-1,,1 texts
+2026-11-20 15:53:35,149.49,text_opener,llama3.1:8b,true,true,false,2302.0,2283.4,5.4,204.2,2060.1,2141,80,38.83,3,8,
+2026-11-20 15:53:39,153.76,text_opener,llama3.1:8b,true,true,false,4269.7,4246.7,7.7,49.3,4177.9,2141,137,32.79,3,8,
+2026-11-20 15:53:40,154.74,embed_query,nomic-embed-text,true,true,false,41.0,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:53:43,157.42,text_reply,llama3.1:8b,true,true,false,2679.0,2661.8,8.0,203.3,2435.9,2146,94,38.59,3,8,
+2026-11-20 15:53:43,157.73,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,promise (phrase 1.00)
+2026-11-20 15:53:44,158.37,embed_query,nomic-embed-text,true,true,false,56.7,0.0,0.0,0.0,0.0,13,0,0.0,-1,,1 texts
+2026-11-20 15:53:48,162.87,text_reply,llama3.1:8b,true,true,false,4496.6,4477.3,8.1,234.4,4217.8,2202,154,36.51,3,8,
+2026-11-20 15:53:49,163.55,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,ask_feelings (chip 1.00)
+2026-11-20 15:53:51,165.25,embed_query,nomic-embed-text,true,true,false,40.5,0.0,0.0,0.0,0.0,36,0,0.0,-1,,1 texts
+2026-11-20 15:53:54,168.02,text_opener,llama3.1:8b,true,true,false,2761.0,2741.0,7.5,291.3,2427.3,2193,85,35.02,3,8,
+2026-11-20 15:53:57,171.18,text_opener,llama3.1:8b,true,true,false,3160.2,3140.8,6.8,45.0,3075.9,2193,114,37.06,3,8,
+2026-11-20 15:53:58,172.25,embed_query,nomic-embed-text,true,true,false,40.3,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:54:02,176.36,text_reply,llama3.1:8b,true,true,false,4099.9,4079.3,9.5,259.7,3789.1,2184,122,32.2,3,8,
+2026-11-20 15:54:07,181.29,text_reply,llama3.1:8b,true,true,false,4929.1,4908.2,8.6,51.6,4834.2,2184,149,30.82,3,8,
+2026-11-20 15:54:07,181.33,embed_memory,nomic-embed-text,true,true,false,39.7,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:54:07,181.38,embed_memory,nomic-embed-text,true,true,false,46.4,0.0,0.0,0.0,0.0,19,0,0.0,-1,,1 texts
+2026-11-20 15:54:07,181.42,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,ask_feelings (phrase 1.00)
+2026-11-20 15:54:08,182.12,embed_query,nomic-embed-text,true,true,false,40.5,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:54:11,185.79,text_reply,llama3.1:8b,true,true,false,3670.0,3650.4,8.1,260.1,3361.9,2177,102,30.34,3,8,
+2026-11-20 15:54:12,185.96,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,apologise (chip 1.00)
+2026-11-20 15:54:12,186.66,embed_query,nomic-embed-text,true,true,false,27.4,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:54:15,189.04,text_reply,llama3.1:8b,true,true,false,2371.9,2352.0,9.4,333.3,1994.7,2225,67,33.59,3,8,
+2026-11-20 15:54:15,189.41,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,comfort (phrase 1.00)
+2026-11-20 15:54:15,189.56,embed_query,nomic-embed-text,true,true,false,47.7,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:54:20,194.54,day_summary,llama3.1:8b,true,true,false,4982.8,4961.1,8.1,500.0,4432.0,2508,176,39.71,3,8,
+2026-11-20 15:54:20,194.58,embed_memory,nomic-embed-text,true,true,false,40.1,0.0,0.0,0.0,0.0,24,0,0.0,-1,,1 texts
+2026-11-20 15:54:24,198.11,embed_memory,nomic-embed-text,true,true,false,46.4,0.0,0.0,0.0,0.0,17,0,0.0,-1,,1 texts
+2026-11-20 15:54:24,198.31,embed_query,nomic-embed-text,true,true,false,46.5,0.0,0.0,0.0,0.0,36,0,0.0,-1,,1 texts
+2026-11-20 15:54:29,203.35,text_opener,llama3.1:8b,true,true,false,5038.5,5016.9,7.3,301.2,4690.2,2147,155,33.05,4,8,
+2026-11-20 15:54:29,203.38,embed_memory,nomic-embed-text,true,true,false,27.5,0.0,0.0,0.0,0.0,11,0,0.0,-1,,1 texts
+2026-11-20 15:54:29,203.42,embed_memory,nomic-embed-text,true,true,false,44.2,0.0,0.0,0.0,0.0,11,0,0.0,-1,,1 texts
+2026-11-20 15:54:30,204.22,embed_query,nomic-embed-text,true,true,false,40.5,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:54:34,207.97,text_reply,llama3.1:8b,true,true,false,3738.9,3717.2,7.9,229.9,3460.8,2142,130,37.56,4,8,
+2026-11-20 15:54:34,208.04,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:54:34,208.77,embed_query,nomic-embed-text,true,true,false,33.5,0.0,0.0,0.0,0.0,7,0,0.0,-1,,1 texts
+2026-11-20 15:54:37,210.9,text_reply,llama3.1:8b,true,true,false,2122.3,2103.0,7.1,256.0,1824.3,2177,62,33.99,4,8,
+2026-11-20 15:54:40,213.92,text_reply,llama3.1:8b,true,true,false,3019.6,2998.4,6.5,50.3,2926.7,2177,92,31.44,4,8,
+2026-11-20 15:54:40,214.04,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,food (phrase 1.00)
+2026-11-20 15:54:41,215.74,embed_query,nomic-embed-text,true,true,false,46.8,0.0,0.0,0.0,0.0,36,0,0.0,-1,,1 texts
+2026-11-20 15:54:46,219.92,text_opener,llama3.1:8b,true,true,false,4177.2,4158.1,11.1,260.4,3873.0,2103,109,28.14,4,8,
+2026-11-20 15:54:48,222.38,text_opener,llama3.1:8b,true,true,false,2463.9,2440.9,10.0,53.8,2359.7,2103,71,30.09,4,8,
+2026-11-20 15:54:49,223.41,embed_query,nomic-embed-text,true,true,false,41.2,0.0,0.0,0.0,0.0,11,0,0.0,-1,,1 texts
+2026-11-20 15:54:52,226.05,text_reply,llama3.1:8b,true,true,false,2632.8,2614.6,8.9,205.1,2385.3,2125,68,28.51,4,8,
+2026-11-20 15:54:52,226.24,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:54:53,226.92,embed_query,nomic-embed-text,true,true,false,41.2,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:54:55,229.88,text_reply,llama3.1:8b,true,true,false,2962.4,2952.3,8.6,199.0,2727.5,2141,81,29.7,4,8,
+2026-11-20 15:54:59,233.71,text_reply,llama3.1:8b,true,true,false,3825.9,3808.3,9.7,51.1,3729.2,2141,119,31.91,4,8,
+2026-11-20 15:55:00,234.12,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (phrase 1.00)
+2026-11-20 15:55:01,235.83,embed_query,nomic-embed-text,true,true,false,47.3,0.0,0.0,0.0,0.0,36,0,0.0,-1,,1 texts
+2026-11-20 15:55:05,239.06,text_opener,llama3.1:8b,true,true,false,3226.4,3205.7,9.4,251.7,2930.0,2106,97,33.11,4,8,
+2026-11-20 15:55:08,242.01,text_opener,llama3.1:8b,true,true,false,2957.6,2938.1,8.1,52.6,2863.1,2106,80,27.94,4,8,
+2026-11-20 15:55:08,242.76,embed_query,nomic-embed-text,true,true,false,33.5,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:55:13,247.69,text_reply,llama3.1:8b,true,true,false,4927.1,4909.1,7.6,230.6,4658.2,2100,160,34.35,4,8,
+2026-11-20 15:55:13,247.74,embed_memory,nomic-embed-text,true,true,false,40.0,0.0,0.0,0.0,0.0,12,0,0.0,-1,,1 texts
+2026-11-20 15:55:13,247.78,embed_memory,nomic-embed-text,true,true,false,46.3,0.0,0.0,0.0,0.0,16,0,0.0,-1,,1 texts
+2026-11-20 15:55:14,248.09,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:55:14,248.76,embed_query,nomic-embed-text,true,true,false,40.2,0.0,0.0,0.0,0.0,13,0,0.0,-1,,1 texts
+2026-11-20 15:55:18,252.46,text_reply,llama3.1:8b,true,true,false,3691.4,3671.8,12.0,232.3,3408.7,2120,114,33.44,4,8,
+2026-11-20 15:55:19,252.91,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,reassure (phrase 1.00)
+2026-11-20 15:55:19,253.6,embed_query,nomic-embed-text,true,true,false,40.9,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:55:22,256.84,text_reply,llama3.1:8b,true,true,false,3239.6,3218.2,7.9,254.1,2939.8,2161,100,34.02,4,8,
+2026-11-20 15:55:23,256.91,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,goodnight (chip 1.00)
+2026-11-20 15:55:23,257.06,embed_query,nomic-embed-text,true,true,false,40.4,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:55:30,264.13,day_summary,llama3.1:8b,true,true,false,7065.6,7056.5,8.0,406.1,6624.7,2404,280,42.27,4,8,
+2026-11-20 15:55:30,264.39,embed_memory,nomic-embed-text,true,true,false,259.7,0.0,0.0,0.0,0.0,47,0,0.0,-1,,1 texts
+2026-11-20 15:55:34,268.31,embed_query,nomic-embed-text,true,true,false,33.3,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:55:40,274.22,text_reply,llama3.1:8b,true,true,false,5912.1,5893.1,11.2,439.5,5151.3,2137,183,35.53,5,8,
+2026-11-20 15:55:40,274.28,embed_memory,nomic-embed-text,true,true,false,52.8,0.0,0.0,0.0,0.0,11,0,0.0,-1,,1 texts
+2026-11-20 15:55:40,274.32,embed_memory,nomic-embed-text,true,true,false,38.5,0.0,0.0,0.0,0.0,12,0,0.0,-1,,1 texts
+2026-11-20 15:55:40,274.43,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,compliment_work (chip 1.00)
+2026-11-20 15:55:40,274.87,embed_query,nomic-embed-text,true,true,false,40.3,0.0,0.0,0.0,0.0,33,0,0.0,-1,,1 texts
+2026-11-20 15:55:45,279.71,text_opener,llama3.1:8b,true,true,false,4829.8,4817.6,7.8,216.5,4578.7,2134,154,33.63,5,8,
+2026-11-20 15:55:45,279.74,embed_memory,nomic-embed-text,true,true,false,32.8,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:55:45,279.79,embed_memory,nomic-embed-text,true,true,false,45.4,0.0,0.0,0.0,0.0,20,0,0.0,-1,,1 texts
+2026-11-20 15:55:46,280.54,embed_query,nomic-embed-text,true,true,false,40.5,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:55:49,283.08,text_reply,llama3.1:8b,true,true,false,2538.1,2519.2,7.2,244.1,2252.2,2141,79,35.08,5,8,
+2026-11-20 15:55:52,286.46,text_reply,llama3.1:8b,true,true,false,3373.2,3350.8,6.9,50.1,3278.8,2141,98,29.89,5,8,
+2026-11-20 15:55:52,286.87,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,ask_feelings (chip 1.00)
+2026-11-20 15:55:53,287.57,embed_query,nomic-embed-text,true,true,false,33.5,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:55:57,291.65,text_reply,llama3.1:8b,true,true,false,4079.7,4062.9,10.5,464.2,3574.2,2220,104,29.1,5,8,
+2026-11-20 15:56:00,294.29,text_reply,llama3.1:8b,true,true,false,2636.2,2614.9,7.5,55.9,2529.2,2220,84,33.21,5,8,
+2026-11-20 15:56:00,294.36,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,promise (phrase 1.00)
+2026-11-20 15:56:02,296.08,embed_query,nomic-embed-text,true,true,false,54.2,0.0,0.0,0.0,0.0,33,0,0.0,-1,,1 texts
+2026-11-20 15:56:05,299.03,text_opener,llama3.1:8b,true,true,false,2947.2,2930.3,10.8,307.7,2596.8,2198,86,33.12,5,8,
+2026-11-20 15:56:06,300.1,embed_query,nomic-embed-text,true,true,false,40.8,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:56:10,304.02,text_reply,llama3.1:8b,true,true,false,3913.7,3889.9,11.1,217.8,3647.9,2150,130,35.64,5,8,
+2026-11-20 15:56:10,304.47,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,apologise (chip 1.00)
+2026-11-20 15:56:11,305.25,embed_query,nomic-embed-text,true,true,false,34.2,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:56:14,308.76,text_reply,llama3.1:8b,true,true,false,3510.0,3489.0,12.4,247.6,3208.7,2238,116,36.15,5,8,
+2026-11-20 15:56:15,309.1,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,ask_feelings (phrase 1.00)
+2026-11-20 15:56:16,310.81,embed_query,nomic-embed-text,true,true,false,47.3,0.0,0.0,0.0,0.0,33,0,0.0,-1,,1 texts
+2026-11-20 15:56:19,313.26,text_opener,llama3.1:8b,true,true,false,2454.4,2435.0,7.7,279.7,2134.2,2178,74,34.67,5,8,
+2026-11-20 15:56:22,316.79,text_opener,llama3.1:8b,true,true,false,3526.7,3519.8,7.5,47.4,3451.5,2178,121,35.06,5,8,
+2026-11-20 15:56:24,318.67,embed_query,nomic-embed-text,true,true,false,26.7,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:56:28,322.74,text_reply,llama3.1:8b,true,true,false,4059.1,4041.7,6.7,228.5,3782.7,2204,147,38.86,5,8,
+2026-11-20 15:56:28,322.78,embed_memory,nomic-embed-text,true,true,false,40.0,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:56:28,322.82,embed_memory,nomic-embed-text,true,true,false,39.0,0.0,0.0,0.0,0.0,6,0,0.0,-1,,1 texts
+2026-11-20 15:56:29,323.07,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,goodnight (chip 1.00)
+2026-11-20 15:56:29,323.76,embed_query,nomic-embed-text,true,true,false,40.3,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:56:34,328.68,text_reply,llama3.1:8b,true,true,false,4912.5,4895.9,8.1,287.1,4586.1,2200,147,32.05,5,8,
+2026-11-20 15:56:35,328.92,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,comfort (phrase 1.00)
+2026-11-20 15:56:35,329.67,embed_query,nomic-embed-text,true,true,false,54.5,0.0,0.0,0.0,0.0,11,0,0.0,-1,,1 texts
+2026-11-20 15:56:38,332.4,text_reply,llama3.1:8b,true,true,false,2726.0,2708.1,8.8,260.5,2423.5,2247,84,34.66,5,8,
+2026-11-20 15:56:38,332.44,embed_memory,nomic-embed-text,true,true,false,39.8,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:56:38,332.88,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:56:39,333.01,embed_query,nomic-embed-text,true,true,false,32.7,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:56:46,340.1,day_summary,llama3.1:8b,true,true,false,7086.4,7067.8,8.7,502.9,6542.1,2611,289,44.18,5,8,
+2026-11-20 15:56:48,342.08,embed_query,nomic-embed-text,true,true,false,32.0,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:56:50,344.51,release,llama3.1:8b,true,true,false,2433.5,2413.5,9.1,393.4,1984.7,2353,61,30.74,6,8,
+2026-11-20 15:56:50,344.58,embed_memory,nomic-embed-text,true,true,false,60.1,0.0,0.0,0.0,0.0,23,0,0.0,-1,,1 texts
+2026-11-20 15:56:52,346.11,embed_memory,nomic-embed-text,true,true,false,43.6,0.0,0.0,0.0,0.0,15,0,0.0,-1,,1 texts
+2026-11-20 15:56:52,346.31,embed_query,nomic-embed-text,true,true,false,47.0,0.0,0.0,0.0,0.0,45,0,0.0,-1,,1 texts
+2026-11-20 15:56:56,350.14,text_opener,llama3.1:8b,true,true,false,3821.6,3802.4,9.9,346.8,3423.0,2227,108,31.55,6,8,
+2026-11-20 15:56:58,352.71,text_opener,llama3.1:8b,true,true,false,2568.2,2549.1,9.0,57.0,2465.7,2227,78,31.63,6,8,
+2026-11-20 15:56:59,353.47,embed_query,nomic-embed-text,true,true,false,34.1,0.0,0.0,0.0,0.0,7,0,0.0,-1,,1 texts
+2026-11-20 15:57:03,357.18,text_reply,llama3.1:8b,true,true,false,3703.7,3683.3,10.0,259.4,3393.8,2211,129,38.01,6,8,
+2026-11-20 15:57:03,357.62,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,food (phrase 1.00)
+2026-11-20 15:57:04,358.22,embed_query,nomic-embed-text,true,true,false,40.7,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:57:08,362.62,text_reply,llama3.1:8b,true,true,false,4398.2,4379.6,7.4,265.9,4091.5,2219,130,31.77,6,8,
+2026-11-20 15:57:08,362.67,embed_memory,nomic-embed-text,true,true,false,41.4,0.0,0.0,0.0,0.0,7,0,0.0,-1,,1 texts
+2026-11-20 15:57:09,363.13,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:57:10,364.82,embed_query,nomic-embed-text,true,true,false,39.9,0.0,0.0,0.0,0.0,33,0,0.0,-1,,1 texts
+2026-11-20 15:57:14,368.28,text_opener,llama3.1:8b,true,true,false,3460.4,3440.9,11.4,334.1,3078.5,2206,96,31.18,6,8,
+2026-11-20 15:57:14,368.33,embed_memory,nomic-embed-text,true,true,false,46.3,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:57:15,369.23,embed_query,nomic-embed-text,true,true,false,54.9,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:57:20,374.01,text_reply,llama3.1:8b,true,true,false,4774.0,4752.1,6.8,219.7,4513.1,2149,148,32.79,6,8,
+2026-11-20 15:57:20,374.45,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (phrase 1.00)
+2026-11-20 15:57:21,375.22,embed_query,nomic-embed-text,true,true,false,40.7,0.0,0.0,0.0,0.0,11,0,0.0,-1,,1 texts
+2026-11-20 15:57:25,379.52,text_reply,llama3.1:8b,true,true,false,4294.1,4273.1,9.8,258.5,3987.0,2211,109,27.34,6,8,
+2026-11-20 15:57:25,379.7,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:57:27,381.39,embed_query,nomic-embed-text,true,true,false,39.9,0.0,0.0,0.0,0.0,36,0,0.0,-1,,1 texts
+2026-11-20 15:57:30,384.29,text_opener,llama3.1:8b,true,true,false,2898.2,2879.6,12.1,295.1,2555.2,2162,76,29.74,6,8,
+2026-11-20 15:57:31,385.62,embed_query,nomic-embed-text,true,true,false,44.6,0.0,0.0,0.0,0.0,13,0,0.0,-1,,1 texts
+2026-11-20 15:57:34,388.55,text_reply,llama3.1:8b,true,true,false,2925.3,2915.8,13.3,234.0,2650.1,2174,62,23.4,6,8,
+2026-11-20 15:57:34,388.62,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,reassure (phrase 1.00)
+2026-11-20 15:57:35,389.34,embed_query,nomic-embed-text,true,true,false,54.7,0.0,0.0,0.0,0.0,11,0,0.0,-1,,1 texts
+2026-11-20 15:57:38,392.57,text_reply,llama3.1:8b,true,true,false,3231.1,3209.5,11.9,236.3,2944.0,2170,91,30.91,6,8,
+2026-11-20 15:57:39,392.97,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,say_i_love_you (chip 1.00)
+2026-11-20 15:57:39,393.67,embed_query,nomic-embed-text,true,true,false,48.2,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:57:42,396.46,text_reply,llama3.1:8b,true,true,false,2780.0,2761.1,13.9,318.3,2408.6,2202,67,27.82,6,8,
+2026-11-20 15:57:42,396.88,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,compliment_work (phrase 1.00)
+2026-11-20 15:57:43,397.02,embed_query,nomic-embed-text,true,true,false,39.9,0.0,0.0,0.0,0.0,5,0,0.0,-1,,1 texts
+2026-11-20 15:57:48,401.99,day_summary,llama3.1:8b,true,true,false,4961.1,4945.0,6.2,491.7,4427.6,2529,171,38.62,6,8,
+2026-11-20 15:57:48,402.33,embed_memory,nomic-embed-text,true,true,false,346.4,0.0,0.0,0.0,0.0,29,0,0.0,-1,,1 texts
+2026-11-20 15:57:52,406.23,embed_query,nomic-embed-text,true,true,false,39.9,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:57:59,413.28,text_reply,llama3.1:8b,true,true,false,7044.3,7025.7,11.6,323.8,6672.9,2192,203,30.42,7,8,
+2026-11-20 15:57:59,413.33,embed_memory,nomic-embed-text,true,true,false,45.5,0.0,0.0,0.0,0.0,17,0,0.0,-1,,1 texts
+2026-11-20 15:58:00,414.06,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,apologise (chip 1.00)
+2026-11-20 15:58:00,414.51,embed_query,nomic-embed-text,true,true,false,46.9,0.0,0.0,0.0,0.0,36,0,0.0,-1,,1 texts
+2026-11-20 15:58:05,418.9,text_opener,llama3.1:8b,true,true,false,4384.3,4362.3,10.3,257.5,4078.0,2192,128,31.39,7,8,
+2026-11-20 15:58:05,418.94,embed_memory,nomic-embed-text,true,true,false,39.8,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:58:05,418.99,embed_memory,nomic-embed-text,true,true,false,43.8,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:58:05,419.81,embed_query,nomic-embed-text,true,true,false,39.9,0.0,0.0,0.0,0.0,10,0,0.0,-1,,1 texts
+2026-11-20 15:58:10,424.13,text_reply,llama3.1:8b,true,true,false,4314.9,4296.9,9.5,237.7,4031.9,2216,148,36.71,7,8,
+2026-11-20 15:58:10,424.19,embed_memory,nomic-embed-text,true,true,false,59.8,0.0,0.0,0.0,0.0,14,0,0.0,-1,,1 texts
+2026-11-20 15:58:10,424.26,intent,phrase,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,promise (phrase 1.00)
+2026-11-20 15:58:11,425.02,embed_query,nomic-embed-text,true,true,false,40.7,0.0,0.0,0.0,0.0,8,0,0.0,-1,,1 texts
+2026-11-20 15:58:16,430.18,text_reply,llama3.1:8b,true,true,false,5153.9,5133.3,8.6,250.8,4858.0,2252,180,37.05,7,8,
+2026-11-20 15:58:16,430.23,embed_memory,nomic-embed-text,true,true,false,45.6,0.0,0.0,0.0,0.0,26,0,0.0,-1,,1 texts
+2026-11-20 15:58:16,430.28,embed_memory,nomic-embed-text,true,true,false,44.3,0.0,0.0,0.0,0.0,14,0,0.0,-1,,1 texts
+2026-11-20 15:58:16,430.39,intent,chip,true,true,true,0.0,0.0,0.0,0.0,0.0,0,0,0.0,-1,,ask_feelings (chip 1.00)
+2026-11-20 15:58:18,432.09,embed_query,nomic-embed-text,true,true,false,40.5,0.0,0.0,0.0,0.0,37,0,0.0,-1,,1 texts

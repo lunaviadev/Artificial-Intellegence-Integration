@@ -1,0 +1,1 @@
+timestamp,session_s,kind,model,ok,json_valid,fallback,round_trip_ms,total_ms,load_ms,prompt_eval_ms,eval_ms,prompt_tokens,output_tokens,tokens_per_sec,day,memories,note

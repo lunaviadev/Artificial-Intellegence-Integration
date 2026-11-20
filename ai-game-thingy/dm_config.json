@@ -1,0 +1,14 @@
+﻿{
+	"ollama_host": "http://127.0.0.1:11434",
+	"model": "llama3.1:8b",
+	"embed_model": "nomic-embed-text",
+	"benchmark_models": ["llama3.2:3b", "llama3.1:8b"],
+	"benchmark_runs": 4,
+	"temperature": 0.85,
+	"num_ctx": 8192,
+	"request_timeout_sec": 300.0,
+	"days": 14,
+	"memories_per_turn": 8,
+	"chat_window": 12,
+	"reduce_effects": false
+}

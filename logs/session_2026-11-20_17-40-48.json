@@ -1,0 +1,135 @@
+{
+	"by_kind": {
+		"day_summary": {
+			"avg_ms": 5389.275,
+			"avg_tok_s": 35.28,
+			"count": 4,
+			"json_valid_rate": 1.0,
+			"max_ms": 8630.9,
+			"min_ms": 3496.5,
+			"output_tokens": 673,
+			"p95_ms": 4831.2
+		},
+		"embed_intent_query": {
+			"avg_ms": 61.4,
+			"avg_tok_s": 0.0,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 61.4,
+			"min_ms": 61.4,
+			"output_tokens": 0,
+			"p95_ms": 61.4
+		},
+		"embed_intents": {
+			"avg_ms": 766.2,
+			"avg_tok_s": 0.0,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 766.2,
+			"min_ms": 766.2,
+			"output_tokens": 0,
+			"p95_ms": 766.2
+		},
+		"embed_memory": {
+			"avg_ms": 98.6965517241379,
+			"avg_tok_s": 0.0,
+			"count": 29,
+			"json_valid_rate": 1.0,
+			"max_ms": 727.9,
+			"min_ms": 32.1,
+			"output_tokens": 0,
+			"p95_ms": 185.3
+		},
+		"embed_query": {
+			"avg_ms": 61.8382978723404,
+			"avg_tok_s": 0.0,
+			"count": 47,
+			"json_valid_rate": 1.0,
+			"max_ms": 66.4,
+			"min_ms": 31.9,
+			"output_tokens": 0,
+			"p95_ms": 66.1
+		},
+		"final_text": {
+			"avg_ms": 793.0,
+			"avg_tok_s": 33.75,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 793.0,
+			"min_ms": 793.0,
+			"output_tokens": 13,
+			"p95_ms": 793.0
+		},
+		"intent": {
+			"avg_ms": 0.0,
+			"avg_tok_s": 0.0,
+			"count": 0,
+			"json_valid_rate": 0.0,
+			"max_ms": 0.0,
+			"min_ms": 0.0,
+			"output_tokens": 0,
+			"p95_ms": 0.0
+		},
+		"text_opener": {
+			"avg_ms": 3376.29333333333,
+			"avg_tok_s": 28.03,
+			"count": 15,
+			"json_valid_rate": 1.0,
+			"max_ms": 4932.3,
+			"min_ms": 2398.3,
+			"output_tokens": 1258,
+			"p95_ms": 4565.2
+		},
+		"text_reply": {
+			"avg_ms": 4106.03870967742,
+			"avg_tok_s": 29.2490322580645,
+			"count": 31,
+			"json_valid_rate": 1.0,
+			"max_ms": 7631.9,
+			"min_ms": 2765.6,
+			"output_tokens": 3429,
+			"p95_ms": 5931.5
+		}
+	},
+	"csv": "C:/Users/kinab/OneDrive/Documents/GitHub/Artificial Intellegence Integration/logs/telemetry_2026-11-20_17-40-48.csv",
+	"fallback_requests": 29,
+	"hardware": {
+		"cpu": "AMD Ryzen 7 260 w/ Radeon 780M Graphics",
+		"cpu_threads": 16,
+		"distribution": "Windows",
+		"godot": "4.7.2-stable (steam)",
+		"os": "Windows",
+		"os_version": "10.0.26200",
+		"ram_gb": 15.3,
+		"render_api": "12_0",
+		"render_gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+		"render_gpu_vendor": "NVIDIA",
+		"renderer": "forward_plus"
+	},
+	"model": {
+		"digest": "46e0c10c039e",
+		"embed_model": "nomic-embed-text",
+		"family": "llama",
+		"format": "gguf",
+		"loaded_size_mb": 5821,
+		"modified_at": "2026-11-20T11:47:28.0818188Z",
+		"name": "llama3.1:8b",
+		"ollama_version": "0.40.16",
+		"parameter_size": "8.0B",
+		"quantization": "Q4_K_M",
+		"size_gb": 4.92,
+		"vram_mb": 5821
+	},
+	"overall": {
+		"avg_ms": 1603.70465116279,
+		"avg_tok_s": 29.4517647058824,
+		"count": 129,
+		"json_valid_rate": 1.0,
+		"max_ms": 8630.9,
+		"min_ms": 31.9,
+		"output_tokens": 5373,
+		"p95_ms": 4866.0
+	},
+	"requests": 158,
+	"session": "2026-11-20_17-40-48"
+}

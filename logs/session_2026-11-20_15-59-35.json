@@ -1,0 +1,95 @@
+{
+	"by_kind": {
+		"embed_intent_query": {
+			"avg_ms": 56.3,
+			"avg_tok_s": 0.0,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 56.3,
+			"min_ms": 56.3,
+			"output_tokens": 0,
+			"p95_ms": 56.3
+		},
+		"embed_intents": {
+			"avg_ms": 884.1,
+			"avg_tok_s": 0.0,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 884.1,
+			"min_ms": 884.1,
+			"output_tokens": 0,
+			"p95_ms": 884.1
+		},
+		"embed_memory": {
+			"avg_ms": 185.833333333333,
+			"avg_tok_s": 0.0,
+			"count": 6,
+			"json_valid_rate": 1.0,
+			"max_ms": 725.8,
+			"min_ms": 46.0,
+			"output_tokens": 0,
+			"p95_ms": 177.7
+		},
+		"embed_query": {
+			"avg_ms": 40.6,
+			"avg_tok_s": 0.0,
+			"count": 3,
+			"json_valid_rate": 1.0,
+			"max_ms": 41.4,
+			"min_ms": 39.9,
+			"output_tokens": 0,
+			"p95_ms": 40.5
+		},
+		"text_opener": {
+			"avg_ms": 5915.4,
+			"avg_tok_s": 27.94,
+			"count": 2,
+			"json_valid_rate": 0.5,
+			"max_ms": 8307.1,
+			"min_ms": 3523.7,
+			"output_tokens": 315,
+			"p95_ms": 3523.7
+		}
+	},
+	"csv": "C:/Users/kinab/OneDrive/Documents/GitHub/Artificial Intellegence Integration/logs/telemetry_2026-11-20_15-59-35.csv",
+	"fallback_requests": 0,
+	"hardware": {
+		"cpu": "AMD Ryzen 7 260 w/ Radeon 780M Graphics",
+		"cpu_threads": 16,
+		"distribution": "Windows",
+		"godot": "4.7.2-stable (steam)",
+		"os": "Windows",
+		"os_version": "10.0.26200",
+		"ram_gb": 15.3,
+		"render_api": "12_0",
+		"render_gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+		"render_gpu_vendor": "NVIDIA",
+		"renderer": "forward_plus"
+	},
+	"model": {
+		"digest": "46e0c10c039e",
+		"embed_model": "nomic-embed-text",
+		"family": "llama",
+		"format": "gguf",
+		"loaded_size_mb": 5821,
+		"modified_at": "2026-11-20T11:47:28.0818188Z",
+		"name": "llama3.1:8b",
+		"ollama_version": "0.40.16",
+		"parameter_size": "8.0B",
+		"quantization": "Q4_K_M",
+		"size_gb": 4.92,
+		"vram_mb": 5821
+	},
+	"overall": {
+		"avg_ms": 1077.53846153846,
+		"avg_tok_s": 27.94,
+		"count": 13,
+		"json_valid_rate": 0.923076923076923,
+		"max_ms": 8307.1,
+		"min_ms": 39.9,
+		"output_tokens": 315,
+		"p95_ms": 3523.7
+	},
+	"requests": 13,
+	"session": "2026-11-20_15-59-35"
+}

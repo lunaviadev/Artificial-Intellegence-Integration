@@ -1,0 +1,12 @@
+# hardware: AMD Ryzen 7 260 w/ Radeon 780M Graphics | NVIDIA GeForce RTX 5060 Laptop GPU | 15.3 GB | Windows
+model,run,kind,round_trip_ms,load_ms,prompt_tokens,output_tokens,tokens_per_sec,valid,sample
+llama3.2:3b,0,text,7379.2,5085.7,971,71,37.38,true,"whaaat's going on, babe? did somethin' happn? "
+llama3.2:3b,1,text,2595.7,10.9,971,145,57.72,true,"babeee, can u pls just relax? rent is due and i wanna go outside with u tomorrow. i'll do some game work if u want"
+llama3.2:3b,2,text,2227.9,7.8,968,91,42.51,true,lol yeah lol
+llama3.2:3b,3,text,2963.8,6.3,965,149,51.83,true,"babeee, you said that alredy. wha happnd to ur promise??"
+llama3.2:3b,0,diary,2650.0,8.7,959,199,77.53,true,"today is kinda hard to process, my anxiety is all quiet and calm, which is weird, and i'm just kinda"
+llama3.1:8b,0,text,16525.8,14048.9,961,59,32.22,true,pleaseee dont say things like that babe  /  i know u dont think i'm a failure
+llama3.1:8b,1,text,2344.4,7.6,961,63,28.06,true,:/ can you wait till i finish this bug? i want to do it today
+llama3.1:8b,2,text,3589.9,6.9,958,128,36.8,true,oh yeaaah >_< that was a mess :p
+llama3.1:8b,3,text,3144.5,8.3,955,113,37.29,true,hey noooo what's wrong???
+llama3.1:8b,0,diary,3498.9,6.8,949,161,47.66,true,"today's gonna be a good day, i can feel it. june's coming over soon and we're gonna work on her art."

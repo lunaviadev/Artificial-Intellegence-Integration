@@ -1,0 +1,135 @@
+{
+	"by_kind": {
+		"day_summary": {
+			"avg_ms": 7008.03333333333,
+			"avg_tok_s": 37.61,
+			"count": 3,
+			"json_valid_rate": 1.0,
+			"max_ms": 8243.6,
+			"min_ms": 5041.8,
+			"output_tokens": 708,
+			"p95_ms": 7738.7
+		},
+		"embed_intent_query": {
+			"avg_ms": 39.5,
+			"avg_tok_s": 0.0,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 39.5,
+			"min_ms": 39.5,
+			"output_tokens": 0,
+			"p95_ms": 39.5
+		},
+		"embed_intents": {
+			"avg_ms": 834.9,
+			"avg_tok_s": 0.0,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 834.9,
+			"min_ms": 834.9,
+			"output_tokens": 0,
+			"p95_ms": 834.9
+		},
+		"embed_memory": {
+			"avg_ms": 95.7260869565217,
+			"avg_tok_s": 0.0,
+			"count": 23,
+			"json_valid_rate": 1.0,
+			"max_ms": 602.9,
+			"min_ms": 27.5,
+			"output_tokens": 0,
+			"p95_ms": 245.7
+		},
+		"embed_query": {
+			"avg_ms": 253.413888888889,
+			"avg_tok_s": 0.0,
+			"count": 36,
+			"json_valid_rate": 1.0,
+			"max_ms": 7413.2,
+			"min_ms": 26.6,
+			"output_tokens": 0,
+			"p95_ms": 95.5
+		},
+		"final_text": {
+			"avg_ms": 846.8,
+			"avg_tok_s": 37.02,
+			"count": 1,
+			"json_valid_rate": 1.0,
+			"max_ms": 846.8,
+			"min_ms": 846.8,
+			"output_tokens": 18,
+			"p95_ms": 846.8
+		},
+		"intent": {
+			"avg_ms": 0.0,
+			"avg_tok_s": 0.0,
+			"count": 0,
+			"json_valid_rate": 0.0,
+			"max_ms": 0.0,
+			"min_ms": 0.0,
+			"output_tokens": 0,
+			"p95_ms": 0.0
+		},
+		"text_opener": {
+			"avg_ms": 3115.53636363636,
+			"avg_tok_s": 31.7263636363636,
+			"count": 11,
+			"json_valid_rate": 1.0,
+			"max_ms": 4594.9,
+			"min_ms": 2102.7,
+			"output_tokens": 979,
+			"p95_ms": 4483.0
+		},
+		"text_reply": {
+			"avg_ms": 122267.627272727,
+			"avg_tok_s": 31.3228125,
+			"count": 33,
+			"json_valid_rate": 0.96969696969697,
+			"max_ms": 3912624.8,
+			"min_ms": 2070.0,
+			"output_tokens": 3571,
+			"p95_ms": 5850.2
+		}
+	},
+	"csv": "C:/Users/kinab/OneDrive/Documents/GitHub/Artificial Intellegence Integration/logs/telemetry_2026-11-20_16-26-27.csv",
+	"fallback_requests": 22,
+	"hardware": {
+		"cpu": "AMD Ryzen 7 260 w/ Radeon 780M Graphics",
+		"cpu_threads": 16,
+		"distribution": "Windows",
+		"godot": "4.7.2-stable (steam)",
+		"os": "Windows",
+		"os_version": "10.0.26200",
+		"ram_gb": 15.3,
+		"render_api": "12_0",
+		"render_gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+		"render_gpu_vendor": "NVIDIA",
+		"renderer": "forward_plus"
+	},
+	"model": {
+		"digest": "46e0c10c039e",
+		"embed_model": "nomic-embed-text",
+		"family": "llama",
+		"format": "gguf",
+		"loaded_size_mb": 5821,
+		"modified_at": "2026-11-20T11:47:28.0818188Z",
+		"name": "llama3.1:8b",
+		"ollama_version": "0.40.16",
+		"parameter_size": "8.0B",
+		"quantization": "Q4_K_M",
+		"size_gb": 4.92,
+		"vram_mb": 5821
+	},
+	"overall": {
+		"avg_ms": 37643.7844036697,
+		"avg_tok_s": 31.9397872340426,
+		"count": 109,
+		"json_valid_rate": 0.990825688073395,
+		"max_ms": 3912624.8,
+		"min_ms": 26.6,
+		"output_tokens": 5276,
+		"p95_ms": 5297.7
+	},
+	"requests": 131,
+	"session": "2026-11-20_16-26-27"
+}

@@ -1,0 +1,99 @@
+[
+	{"id": "welcome", "trigger": {"day": 1, "slot": 0}, "title": "day one",
+		"text": "ophia is already at her desk when you wake up, hoodie sleeves over her hands.\n\nophia: rent's due on day 7. and day 14. i did the math like nine times.\nophia: i'm going to make a game. a real one. and we're going to be fine.\nophia: ...right?",
+		"choices": [
+			{"label": "\"we're going to be more than fine.\"", "effects": {"affection": 4, "motivation": 5}, "result": "she smiles like she's trying not to.", "memory": {"fact": "on day 1 she told ophia they would be 'more than fine'", "type": "promise_like", "importance": 3}},
+			{"label": "\"as long as you don't burn out.\"", "effects": {"stress": -4, "affection": 2}, "result": "'no promises,' she says, and it's a joke, mostly.", "memory": {"fact": "on day 1 she worried out loud that ophia would burn out", "type": "her_feeling", "importance": 2}},
+			{"label": "\"you'd better. i like having a roof.\"", "effects": {"motivation": 6, "stress": 4}, "result": "she laughs. then she opens the engine and doesn't look up for a while."}
+		]},
+	{"id": "jam_invite", "trigger": {"day": 4}, "title": "an invite",
+		"text": "a notification: 'MIDNIGHT JAM - 48 hours - theme announced day 5'.\n\nophia: everyone's doing it. mira's doing it.\nophia: it'd be good for hype. it'd also be really really hard.",
+		"choices": [
+			{"label": "\"do it. i'll keep you fed.\"", "effects": {"motivation": 8, "stress": 6}, "set_flag": "jam_invite", "result": "the jam is unlocked on days 5-6 (TODO.exe).", "memory": {"fact": "she encouraged ophia to enter the midnight jam and promised to keep her fed", "type": "shared_moment", "importance": 3}},
+			{"label": "\"skip it. focus on your own thing.\"", "effects": {"stress": -6, "motivation": -2}, "result": "she nods, relieved, then checks mira's page anyway."}
+		]},
+	{"id": "rent_panic", "trigger": {"days": [6, 13], "money_below_rent": true}, "title": "the math",
+		"text": "ophia is sitting on the floor with a spreadsheet.\n\nophia: we don't have enough. we don't have enough and it's my fault.\nophia: i could take freelance work. it's soulless sprite cleanup but it pays.",
+		"choices": [
+			{"label": "\"take the freelance gig.\"", "effects": {"money": 180, "motivation": -10, "stress": 8, "progress": -5}, "result": "+$180. she works on someone else's game all night. she doesn't talk about it."},
+			{"label": "\"we'll figure it out together.\"", "phone": {"prompt": "she's spiralling. text her something that actually helps.", "success_intents": ["reassure", "comfort", "promise", "say_i_love_you"],
+				"success": {"effects": {"stress": -10, "paranoia": -5, "affection": 5}, "text": "she breathes. 'okay. okay. together.'"},
+				"fail": {"effects": {"stress": 8, "paranoia": 6}, "text": "she doesn't answer. the spreadsheet stays open all night."}}},
+			{"label": "\"sell the old console.\"", "effects": {"money": 120, "affection": -3}, "result": "+$120. it was the console you two played on the night you met. she doesn't say anything."}
+		]},
+	{"id": "first_reviews", "trigger": {"flag": "just_released"}, "title": "reviews are in",
+		"text": "the first reviews of her game are live. ophia hasn't refreshed the page in four minutes, which is a personal record.\n\nophia: should i read them\nophia: don't let me read them\nophia: i'm reading them",
+		"choices": [
+			{"label": "read them together, holding her hand", "effects": {"affection": 6, "stress": -3}, "result": "whatever they say, she isn't alone for it.", "memory": {"fact": "they read the first reviews of her new game together, holding hands", "type": "shared_moment", "importance": 4}},
+			{"label": "close the laptop. \"tomorrow.\"", "effects": {"stress": -6, "paranoia": 4}, "result": "she lets you. her eyes keep drifting to it."},
+			{"label": "let her read them alone", "effects": {"paranoia": 6, "stress": 6}, "result": "you hear her breathing change from across the room."}
+		]},
+	{"id": "hate_thread", "trigger": {"min_day": 4, "stat": {"fans": [180, 99999]}}, "title": "a thread",
+		"text": "someone posted a thread: 'is ophia's stuff actually good or just aesthetic?'. it has 400 replies.\n\nophia: they're saying i copy mira\nophia: are they right\nophia: be honest",
+		"choices": [
+			{"label": "answer her by text", "phone": {"prompt": "she wants honesty and she wants to be okay. what do you say?", "success_intents": ["reassure", "compliment_work", "comfort", "say_i_love_you"],
+				"success": {"effects": {"paranoia": -6, "motivation": 6}, "text": "'...you really think so?' she closes the thread.", "memory": {"fact": "when a hate thread said she copied mira, her girlfriend told her her work was her own", "type": "shared_moment", "importance": 4}},
+				"fail": {"effects": {"paranoia": 10, "stress": 8}, "text": "she reads all 400 replies. twice."}}},
+			{"label": "report the thread and log her out", "effects": {"stress": -4, "paranoia": 3, "affection": 2}, "result": "she lets you take the phone. she asks for it back an hour later."}
+		]},
+	{"id": "breakdown_3am", "trigger": {"slot": 2, "stat": {"stress": [72, 100]}}, "title": "3:14 am",
+		"text": "you wake up and her side of the bed is cold. she's in the bathroom with the light off.\n\nophia: i can't breathe right\nophia: everything is too loud\nophia: please don't look at me",
+		"choices": [
+			{"label": "sit outside the door and text her", "phone": {"prompt": "she's having a panic attack. only real comfort will reach her.", "success_intents": ["comfort", "reassure", "say_i_love_you"],
+				"success": {"effects": {"stress": -18, "paranoia": -8, "affection": 8}, "text": "after a long time, the door opens. she sits in your lap on the bathroom floor until the sky goes grey.", "memory": {"fact": "on a bad night she had a panic attack in the bathroom and her girlfriend talked her through it from outside the door", "type": "shared_moment", "importance": 5}},
+				"fail": {"effects": {"stress": 10, "paranoia": 12, "affection": -6}, "text": "she doesn't come out until morning. neither of you mentions it.", "memory": {"fact": "on a bad night she was alone in the bathroom and her girlfriend said the wrong thing", "type": "grudge", "importance": 4}}}},
+			{"label": "go back to sleep. she wants space.", "effects": {"stress": 6, "paranoia": 10, "affection": -8}, "result": "she said she wanted space. she didn't mean it. you both know that.", "memory": {"fact": "the night she broke down, her girlfriend went back to sleep", "type": "grudge", "importance": 4}}
+		]},
+	{"id": "who_texting", "trigger": {"min_day": 3, "stat": {"paranoia": [45, 100]}}, "title": "who was that",
+		"text": "your phone buzzes on the table. ophia picks it up before you can.\n\nophia: who's texting you\nophia: you smiled. i saw you smile at it.\nophia: who is it",
+		"choices": [
+			{"label": "hand her the phone", "effects": {"paranoia": -8, "affection": 3}, "result": "it's your mom. ophia goes pink and gives it back. 'sorry. sorry. i'm being weird.'"},
+			{"label": "explain by text", "phone": {"prompt": "she's sure you're hiding something. be careful with your words.", "success_intents": ["reassure", "ask_feelings", "comfort", "say_i_love_you", "apologise"],
+				"success": {"effects": {"paranoia": -10, "affection": 4}, "text": "'okay. i believe you. i want to believe you.'"},
+				"fail": {"effects": {"paranoia": 14, "affection": -6}, "text": "she doesn't believe you. she asks again at dinner."}}},
+			{"label": "\"why are you going through my stuff?\"", "effects": {"paranoia": 12, "affection": -8, "stress": 6}, "result": "'i'm not. i wasn't. forget it.' she doesn't forget it.", "memory": {"fact": "she snapped at ophia for picking up her phone", "type": "grudge", "importance": 3}}
+		]},
+	{"id": "mira_trending", "trigger": {"min_day": 8, "flag_any": ["saw_mira", "released_once"]}, "title": "trending",
+		"text": "mira's new game is #1 on the bazaar. there's a photo of her at an award show. she looks happy.\n\nophia: that was supposed to be me\nophia: that was supposed to be us",
+		"choices": [
+			{"label": "\"you're not her. that's the point.\"", "phone": {"prompt": "she's comparing herself again. say the thing that breaks the spell.", "success_intents": ["reassure", "compliment_work", "compliment_her", "say_i_love_you", "comfort"],
+				"success": {"effects": {"paranoia": -6, "motivation": 10}, "text": "she closes the tab. opens the engine. 'okay. my weird little worlds.'"},
+				"fail": {"effects": {"paranoia": 8, "motivation": -8, "stress": 6}, "text": "she plays mira's game until 4am. she says she's 'researching'."}}},
+			{"label": "\"you could reach out to her? collab?\"", "effects": {"paranoia": 15, "affection": -10, "stress": 8}, "result": "'you want me to talk to my EX.' she stares at you like you're a stranger.", "memory": {"fact": "her girlfriend suggested she collaborate with mira, her ex", "type": "grudge", "importance": 4}}
+		]},
+	{"id": "fan_too_close", "trigger": {"min_day": 6, "stat": {"fans": [300, 99999]}}, "title": "a fan",
+		"text": "a fan sends ophia a 9-page letter, a photo of a building near your apartment, and the words 'i'd do anything for you. more than she does.'\n\nophia: how do they know where we live\nophia: how do they know about you",
+		"choices": [
+			{"label": "report it, lock everything, stay with her", "effects": {"paranoia": 4, "affection": 6, "fans": -20}, "result": "you change passwords together until 2am. she falls asleep against your arm."},
+			{"label": "\"it's just a weird fan. ignore it.\"", "effects": {"paranoia": 14, "stress": 6}, "result": "she checks the window locks three times. then four."}
+		]},
+	{"id": "publisher_offer", "trigger": {"min_day": 9, "flag": "released_once", "stat": {"fans": [250, 99999]}}, "title": "an email",
+		"text": "a big publisher emails: they'll buy the rights to her next game for $1200. their notes say 'less weird, more marketable, cuter protagonist (no offense)'.\n\nophia: that's rent for months\nophia: it's also not my game anymore",
+		"choices": [
+			{"label": "\"take it. we need this.\"", "effects": {"money": 1200, "motivation": -14, "affection": -6}, "set_flag": "sold_out", "result": "+$1200. she signs. she doesn't open the engine for the rest of the day.", "memory": {"fact": "her girlfriend told her to sell her next game to a publisher who wanted it 'less weird'", "type": "grudge", "importance": 4}},
+			{"label": "\"it's your call. i'm with you either way.\"", "phone": {"prompt": "she needs to know you'll love her broke or rich.", "success_intents": ["reassure", "say_i_love_you", "compliment_work", "comfort", "promise"],
+				"success": {"effects": {"motivation": 10, "affection": 6}, "set_flag": "refused_publisher", "text": "she deletes the email. then she undeletes it, prints it, and frames it on the wall as a joke."},
+				"fail": {"effects": {"stress": 8}, "set_flag": "sold_out", "text": "she signs it at 3am without telling you.", "money": 1200}}}
+		]},
+	{"id": "mirror", "trigger": {"stat": {"paranoia": [70, 100]}}, "title": "mirror",
+		"text": "ophia is standing in front of the mirror with all the lights off.\n\nophia: she doesn't look like me\nophia: which one of us are you dating\nophia: be honest. you like the online one better.",
+		"choices": [
+			{"label": "turn the light on and text her", "phone": {"prompt": "she doesn't recognise herself. remind her who she is to you.", "success_intents": ["comfort", "reassure", "say_i_love_you", "compliment_her", "recall_memory"],
+				"success": {"effects": {"paranoia": -16, "affection": 6}, "text": "she turns around. her eyes are wet but they're hers. 'okay. it's me. it's me.'", "memory": {"fact": "when she didn't recognise herself in the mirror, her girlfriend reminded her who she was", "type": "shared_moment", "importance": 5}},
+				"fail": {"effects": {"paranoia": 12, "stress": 8}, "text": "she smiles at the mirror. it isn't a smile you've seen before."}}},
+			{"label": "\"you're scaring me. take your meds.\"", "effects": {"paranoia": -6, "affection": -6, "stress": 6}, "result": "she takes them. she doesn't look at you for the rest of the night."}
+		]},
+	{"id": "breakfast", "trigger": {"min_day": 3, "slot": 0, "stat": {"affection": [80, 100], "paranoia": [0, 40]}}, "title": "good morning",
+		"text": "you wake up to burnt pancakes in the shape of hearts, and a sticky note: 'for my favourite playtester. <3'\n\nophia: i'm in a good mood today. don't jinx it.",
+		"choices": [
+			{"label": "eat every burnt pancake", "effects": {"affection": 6, "motivation": 8, "stress": -6}, "result": "she watches you eat like it's the best review she's ever had.", "memory": {"fact": "she made burnt heart-shaped pancakes for her girlfriend, who ate every single one", "type": "shared_moment", "importance": 4}}
+		]},
+	{"id": "promise_broken", "trigger": {"flag": "pending_broken_promise"}, "title": "you said",
+		"text": "ophia: you said you would.\nophia: it's fine. it's whatever. people say things.",
+		"choices": [
+			{"label": "apologise by text", "phone": {"prompt": "you broke a promise. make it right.", "success_intents": ["apologise", "promise", "comfort", "say_i_love_you"],
+				"success": {"effects": {"affection": 6, "paranoia": -6}, "text": "'...okay. but i'm holding you to the next one.'"},
+				"fail": {"effects": {"paranoia": 8, "affection": -6}, "text": "'see. it's fine.' it is not fine."}}},
+			{"label": "\"i was busy.\"", "effects": {"paranoia": 8, "affection": -8}, "result": "'yeah. everyone is.'"}
+		]}
+]
