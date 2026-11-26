@@ -1,0 +1,45 @@
+{
+	"by_kind": {
+		"intent": {
+			"avg_ms": 0.0,
+			"avg_tok_s": 0.0,
+			"count": 0,
+			"json_valid_rate": 0.0,
+			"max_ms": 0.0,
+			"min_ms": 0.0,
+			"output_tokens": 0,
+			"p95_ms": 0.0
+		}
+	},
+	"csv": "C:/Users/kinab/Documents/Github Repos/Artificial-Intellegence-Integration/logs/telemetry_2026-11-20_18-26-16.csv",
+	"fallback_requests": 7,
+	"hardware": {
+		"cpu": "12th Gen Intel(R) Core(TM) i7-12700KF",
+		"cpu_threads": 20,
+		"distribution": "Windows",
+		"godot": "4.7.2-stable (steam)",
+		"os": "Windows",
+		"os_version": "10.0.26200",
+		"ram_gb": 31.8,
+		"render_api": "12_0",
+		"render_gpu": "NVIDIA GeForce RTX 4070 Ti",
+		"render_gpu_vendor": "NVIDIA",
+		"renderer": "forward_plus"
+	},
+	"model": {
+		"name": "offline-fallback",
+		"reason": "Ollama not reachable at http://127.0.0.1:11434"
+	},
+	"overall": {
+		"avg_ms": 0.0,
+		"avg_tok_s": 0.0,
+		"count": 0,
+		"json_valid_rate": 0.0,
+		"max_ms": 0.0,
+		"min_ms": 0.0,
+		"output_tokens": 0,
+		"p95_ms": 0.0
+	},
+	"requests": 7,
+	"session": "2026-11-20_18-26-16"
+}
